@@ -1,7 +1,12 @@
 <span align="center">
       
 </span> 
- <a href="https://facebook.com/dav.gauutam404"><h1 id="dev-gautam-kumar" align="center">Dev. Gautam Kumar </a><img src="https://user-badge.committers.top/nepal/devsdenepal.svg?a=0n1&u=089j"/> &nbsp;<img src="https://komarev.com/ghpvc/?username=devsdenepal&amp;color=green" alt="view">
+ <a href="https://facebook.com/dav.gauutam404"><h1 id="dev-gautam-kumar" align="center">Dev. Gautam Kumar </a><img src="https://user-badge.committers.top/nepal/devsdenepal.svg?a=0n1&u=089j"/> &nbsp;<img src="https://komarev.com/ghpvc/?username=devsdenepal&amp;color=green" alt="view"><a href="https://gitranks.com/profile/devsdenepal/country">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/devsdenepal/tier.svg?scope=country&amp;theme=dark">
+    <img src="https://gitranks.com/badge/user/devsdenepal/tier.svg?scope=country&amp;theme=light" alt="devsdenepal on GitRanks: gitranks Elite">
+  </picture>
+</a>
 
 </h1> 
 <p align="center"> 
@@ -9,6 +14,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?vCenter=true&amp;lines=Independent+Nepali+Tech+Enthusiast" alt="Intro" > 
 <!--img alt="Screenshot 2023-10-15 at 20-39-06 Dev  Gautam Kumar's ticket for HackSquad 2023 🚀" src="https://github.com/devsdenepal/devsdenepal/assets/111997815/35c355b7-601f-4027-8def-724e2cda82ea"-->
   <p align="center">
+     <a href="https://gitranks.com/profile/devsdenepal"><img alt="devsdenepal on GitRanks: profile" src="https://gitranks.com/badge/user/devsdenepal/profile-card.svg?scheme=classic"></a>
    <a href="https://awesome-github-stats.azurewebsites.net/index.html??cardType=level-alternate&theme=radical&preferLogin=false">    <img  alt="devsdenepal's GitHub Stats" src="https://simobin-s-github-readme-stats.vercel.app/api?username=devsdenepal&theme=radical&include_all_commits=true&hide_border=true&custom_title=devsdenepal%27s%20stats&rank_icon=percentile&show_icons=true&show_owner=true&show=reviews,prs_merged_percentage" />  </a>
   </p>
   <hr/>
