@@ -10,7 +10,7 @@
 
 </h1> 
 <p align="center"> 
-<a href="https://certopus.com/c/d0f63833bfc24f8e90550b6dbb1e00cd"><image alt="i-CES Hacktoberfest Badge" src="https://certopus.s3.ap-south-1.amazonaws.com/badges/d0f63833bfc24f8e90550b6dbb1e00cd.png" height="175px"></image></a><br/>
+<a href="https://certopus.com/c/d0f63833bfc24f8e90550b6dbb1e00cd"><image alt="i-CES Hacktoberfest Badge" src="https://certopus.s3.ap-south-1.amazonaws.com/badges/d0f63833bfc24f8e90550b6dbb1e00cd.png" height="175px"></image></a><a href="https://www.datacamp.com/certificate/AIEDA0013034607585"><img src="https://media.datacamp.com/cms/certification-ai-engineer-for-developers-associate-badge.png"></a><br/>
 <img src="https://readme-typing-svg.herokuapp.com?vCenter=true&amp;lines=Independent+Nepali+Tech+Enthusiast" alt="Intro" > 
 <!--img alt="Screenshot 2023-10-15 at 20-39-06 Dev  Gautam Kumar's ticket for HackSquad 2023 🚀" src="https://github.com/devsdenepal/devsdenepal/assets/111997815/35c355b7-601f-4027-8def-724e2cda82ea"-->
   <p align="center">
